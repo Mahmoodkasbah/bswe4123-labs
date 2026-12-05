@@ -1,7 +1,9 @@
 # Lab 3 – Two Services Talking over HTTP
 
-**Name:** ____________________  **Student ID:** ____________
 
+**Name:** محمود كسبة  
+**Student ID:** 120220219  
+**Instructor:** Esraa Ferwana  
 | Service | Port | Role |
 |---|---|---|
 | Courses Service | 8001 | Knows every course and its capacity (from Lab 2, with an optional delay). |
