@@ -1,0 +1,355 @@
+{
+  "rooms": {
+    "A101": {
+      "room_id": "A101",
+      "building": "Main",
+      "capacity": 40
+    },
+    "B205": {
+      "room_id": "B205",
+      "building": "Main",
+      "capacity": 30
+    },
+    "C301": {
+      "room_id": "C301",
+      "building": "Main",
+      "capacity": 60
+    },
+    "HALL1": {
+      "room_id": "HALL1",
+      "building": "Main",
+      "capacity": 150
+    }
+  },
+  "bookings": {
+    "exam-ex0001": {
+      "room_id": "A101",
+      "day": "2027-01-10",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX0001)"
+    },
+    "exam-ex1001": {
+      "room_id": "A101",
+      "day": "2027-02-04",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1001)"
+    },
+    "exam-ex1002": {
+      "room_id": "A101",
+      "day": "2027-02-05",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1002)"
+    },
+    "exam-ex1003": {
+      "room_id": "A101",
+      "day": "2027-02-06",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1003)"
+    },
+    "exam-ex1005": {
+      "room_id": "A101",
+      "day": "2027-02-08",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1005)"
+    },
+    "exam-ex1006": {
+      "room_id": "A101",
+      "day": "2027-02-09",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1006)"
+    },
+    "exam-ex1007": {
+      "room_id": "A101",
+      "day": "2027-02-10",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1007)"
+    },
+    "exam-ex1008": {
+      "room_id": "A101",
+      "day": "2027-02-11",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1008)"
+    },
+    "exam-ex1009": {
+      "room_id": "A101",
+      "day": "2027-02-12",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1009)"
+    },
+    "exam-ex1010": {
+      "room_id": "A101",
+      "day": "2027-02-13",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1010)"
+    },
+    "exam-ex1011": {
+      "room_id": "A101",
+      "day": "2027-02-14",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1011)"
+    },
+    "exam-ex1012": {
+      "room_id": "A101",
+      "day": "2027-02-15",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1012)"
+    },
+    "exam-ex1013": {
+      "room_id": "A101",
+      "day": "2027-02-16",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1013)"
+    },
+    "exam-ex1014": {
+      "room_id": "A101",
+      "day": "2027-02-17",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1014)"
+    },
+    "exam-ex1015": {
+      "room_id": "A101",
+      "day": "2027-02-18",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1015)"
+    },
+    "exam-ex1016": {
+      "room_id": "A101",
+      "day": "2027-02-19",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1016)"
+    },
+    "exam-ex1017": {
+      "room_id": "A101",
+      "day": "2027-02-20",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1017)"
+    },
+    "exam-ex1018": {
+      "room_id": "A101",
+      "day": "2027-02-21",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1018)"
+    },
+    "exam-ex1019": {
+      "room_id": "A101",
+      "day": "2027-02-22",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1019)"
+    },
+    "exam-ex1020": {
+      "room_id": "A101",
+      "day": "2027-02-23",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1020)"
+    },
+    "exam-ex1021": {
+      "room_id": "A101",
+      "day": "2027-02-24",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1021)"
+    },
+    "exam-ex1022": {
+      "room_id": "A101",
+      "day": "2027-02-25",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1022)"
+    },
+    "exam-ex1023": {
+      "room_id": "A101",
+      "day": "2027-02-26",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1023)"
+    },
+    "exam-ex1024": {
+      "room_id": "A101",
+      "day": "2027-02-27",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1024)"
+    },
+    "exam-ex1026": {
+      "room_id": "A101",
+      "day": "2027-03-01",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1026)"
+    },
+    "exam-ex1027": {
+      "room_id": "A101",
+      "day": "2027-03-02",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1027)"
+    },
+    "exam-ex1028": {
+      "room_id": "A101",
+      "day": "2027-03-03",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1028)"
+    },
+    "exam-ex1029": {
+      "room_id": "A101",
+      "day": "2027-03-04",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1029)"
+    },
+    "exam-ex1030": {
+      "room_id": "A101",
+      "day": "2027-03-05",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1030)"
+    },
+    "exam-ex1031": {
+      "room_id": "A101",
+      "day": "2027-03-06",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1031)"
+    },
+    "exam-ex1034": {
+      "room_id": "A101",
+      "day": "2027-03-09",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1034)"
+    },
+    "exam-ex1035": {
+      "room_id": "A101",
+      "day": "2027-03-10",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1035)"
+    },
+    "exam-ex1036": {
+      "room_id": "A101",
+      "day": "2027-03-11",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1036)"
+    },
+    "exam-ex1037": {
+      "room_id": "A101",
+      "day": "2027-03-12",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1037)"
+    },
+    "exam-ex1038": {
+      "room_id": "A101",
+      "day": "2027-03-13",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1038)"
+    },
+    "exam-ex1039": {
+      "room_id": "A101",
+      "day": "2027-03-14",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1039)"
+    },
+    "exam-ex1040": {
+      "room_id": "A101",
+      "day": "2027-03-15",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1040)"
+    },
+    "exam-ex1041": {
+      "room_id": "A101",
+      "day": "2027-03-16",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1041)"
+    },
+    "exam-ex1042": {
+      "room_id": "A101",
+      "day": "2027-03-17",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1042)"
+    },
+    "exam-ex1043": {
+      "room_id": "A101",
+      "day": "2027-03-18",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1043)"
+    },
+    "exam-ex1044": {
+      "room_id": "A101",
+      "day": "2027-03-19",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1044)"
+    },
+    "exam-ex1045": {
+      "room_id": "A101",
+      "day": "2027-03-20",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1045)"
+    },
+    "exam-ex1046": {
+      "room_id": "A101",
+      "day": "2027-03-21",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1046)"
+    },
+    "exam-ex1047": {
+      "room_id": "A101",
+      "day": "2027-03-22",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1047)"
+    },
+    "exam-ex1048": {
+      "room_id": "A101",
+      "day": "2027-03-23",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1048)"
+    },
+    "exam-ex1049": {
+      "room_id": "A101",
+      "day": "2027-03-24",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1049)"
+    },
+    "exam-ex1050": {
+      "room_id": "A101",
+      "day": "2027-03-25",
+      "start_hour": 9,
+      "end_hour": 11,
+      "purpose": "Exam BSWE4321 (EX1050)"
+    }
+  }
+}
