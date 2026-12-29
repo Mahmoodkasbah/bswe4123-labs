@@ -1,0 +1,8 @@
+*.log
+*.out
+*.csv
+timetable.json
+timetable.json.tmp
+notifier_ids.txt
+__pycache__/
+.venv/
