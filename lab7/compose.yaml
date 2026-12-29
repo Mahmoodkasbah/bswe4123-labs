@@ -1,0 +1,52 @@
+# Lab 7 - the whole system: broker, two services and the notification workers.
+# Start: docker compose up --build -d     Stop: docker compose down
+# The settings are in .env (challenge 2).
+
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "15672:15672"          # management page: http://localhost:15672 (guest / guest)
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  courses:
+    build: .
+    command: uvicorn courses_service:app --host 0.0.0.0 --port 8001 --no-access-log
+    ports:
+      - "8001:8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health/ready', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+
+  enrollment:
+    build: .
+    command: uvicorn enrollment_service:app --host 0.0.0.0 --port 8002 --no-access-log
+    ports:
+      - "8002:8002"
+    env_file: .env             # COURSES_URL and RABBIT_URL: service names, not localhost
+    depends_on:
+      courses:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8002/health/ready', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+
+  notifier:
+    build: .
+    command: python notifier.py
+    env_file: .env             # RABBIT_URL, and PYTHONUNBUFFERED to show print() lines at once
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    restart: unless-stopped
