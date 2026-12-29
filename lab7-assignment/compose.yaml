@@ -1,0 +1,69 @@
+# Lab Assignment 7 - the whole exam system
+# Start: docker compose up --build -d     Stop: docker compose down
+# Settings are in .env. Only the Exam Scheduler (8002) and the RabbitMQ page (15672) are published.
+
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "15672:15672"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  rooms:
+    build: .
+    command: uvicorn room_service:app --host 0.0.0.0 --port 8001 --no-access-log
+    env_file: .env
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health/ready', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+
+  exams:
+    build: .
+    command: uvicorn exam_service:app --host 0.0.0.0 --port 8002 --no-access-log
+    ports:
+      - "8002:8002"
+    env_file: .env
+    depends_on:
+      rooms:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8002/health/ready', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+
+  notifier:
+    build: .
+    command: python /app/notifier.py
+    working_dir: /data            # outbox.log and notifier_ids.txt go to the shared volume
+    volumes:
+      - data:/data
+    env_file: .env
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    restart: unless-stopped
+
+  timetable:
+    build: .
+    command: python /app/timetable.py
+    working_dir: /data            # timetable.json goes to the shared volume
+    volumes:
+      - data:/data
+    env_file: .env
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  data:
